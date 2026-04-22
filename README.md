@@ -136,7 +136,7 @@ The dataset is **imbalanced** — `clothes` has ~3,727 training samples while `b
 ## 🏗️ System Architecture
 
 ```mermaid
-graph TD
+graph LR
     A["📷 Input Image<br/>(224×224×3)"] --> B["🔄 Preprocessing<br/>Resize, Normalize, Augment"]
     B --> C{"🧠 Model Selection"}
     C --> D["ConvNeXt V2"]
